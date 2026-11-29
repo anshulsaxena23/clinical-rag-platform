@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual Environment
+.venv/
+
+# Environment Variables & Secrets
+.env
+
+# Testing & Tooling Caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+logs/
+
+# Data directories (sensitive/uploaded files ignored, synthetic/guidelines tracked)
+data/private/
+data/uploads/
+
+# Operating System & IDEs
+.DS_Store
+.idea/
+.vscode/
