@@ -12,23 +12,29 @@ Enable clinicians and researchers to query synthetic medical records and clinica
 - **Guardrails**: Input and output safety checks, scope boundaries, and clinical consistency verification.
 - **Observability & Evaluation**: Continuous evaluation metrics (faithfulness, answer relevance, citation recall) and telemetry traces.
 
-## Status (Stage 1 - Project Foundation)
+## Status (Stage 1 - Project Foundation & Hardening)
 Currently implemented and verified:
 - [x] Folder structure for production RAG modules and data separation.
 - [x] Configuration management via `pydantic-settings` (`app/core/config.py`).
 - [x] FastAPI application initialization (`app/main.py`) with root service info endpoint (`GET /`).
-- [x] Health check endpoint (`GET /api/v1/health`) via `APIRouter` (`app/api/health.py`).
+- [x] Liveness endpoint (`GET /api/v1/health`) verifying API process availability.
+- [x] Readiness endpoint (`GET /api/v1/ready`) actively verifying PostgreSQL and Qdrant connectivity.
+- [x] Multi-container orchestration via Docker Compose (`api`, `postgres:16`, `qdrant`).
+- [x] Container health checks with startup dependency chaining (API waits for PostgreSQL and Qdrant to be healthy).
+- [x] Persistent named Docker volumes for PostgreSQL and Qdrant storage.
+- [x] Reproducible dependency locking with `requirements.lock` and `requirements-dev.lock`.
 - [x] Automated test suite using `pytest` and `httpx` (`tests/test_health.py`).
 - [x] Code style enforcement and linting configured with `ruff` (`pyproject.toml`).
-- [x] GitHub Actions CI workflow written (`.github/workflows/ci.yml`) for push and pull requests on `main` (not yet run on GitHub).
+- [x] GitHub Actions CI workflow configured (`.github/workflows/ci.yml`) using locked dependencies.
 
 ## How to Run Locally
 
 ### 1. Prerequisites
 - Python 3.11+
 - Virtual environment (`.venv`)
+- Docker & Docker Compose (optional for local standalone, required for full stack)
 
-### 2. Setup & Installation
+### 2. Setup & Installation (Virtual Environment)
 ```bash
 # Clone the repository and navigate to root
 cd clinical-rag-platform
@@ -37,20 +43,70 @@ cd clinical-rag-platform
 python3.11 -m venv .venv
 source .venv/bin/activate
 
-# Install development dependencies
-pip install -r requirements-dev.txt
+# Install locked development dependencies
+pip install -r requirements-dev.lock
 
 # Configure environment variables
 cp .env.example .env
 ```
 
-### 3. Start the API Server
+### 3. Start the API Server Directly
 ```bash
 uvicorn app.main:app --reload --port 8000
 ```
 - Root endpoint: http://localhost:8000/
-- Health check: http://localhost:8000/api/v1/health
+- Liveness check: http://localhost:8000/api/v1/health
+- Readiness check: http://localhost:8000/api/v1/ready
 - Interactive API Docs (Swagger): http://localhost:8000/docs
+
+---
+
+## How to Run with Docker
+
+To orchestrate the full stack including PostgreSQL, Qdrant vector database, and the FastAPI application:
+
+```bash
+# Build and start all services in detached mode
+docker compose up --build -d
+
+# Check service health and status
+docker compose ps
+```
+
+### Endpoints Behavior
+- **Liveness probe** (`GET /api/v1/health`): Checks only that the API service is up and serving requests.
+- **Readiness probe** (`GET /api/v1/ready`): Actively queries both PostgreSQL (`SELECT 1;`) and Qdrant (`/healthz` and collections) to ensure all backing datastores are ready to handle queries.
+
+> [!WARNING]
+> **Data Persistence Warning:** Never use `docker compose down -v` unless you intentionally want to wipe all local data. The `-v` flag permanently removes persistent Docker volumes (`postgres_data` and `qdrant_data`), erasing stored medical records and vector indexes. To stop containers safely while preserving data, run:
+> ```bash
+> docker compose down
+> ```
+
+---
+
+## How to Regenerate Dependency Lock Files
+
+To maintain deterministic builds across environments, production and test dependencies are pinned in `requirements.lock` and `requirements-dev.lock`.
+
+If you update version constraints in `requirements.txt` or `requirements-dev.txt`, regenerate the lock files using Python 3.11:
+
+```bash
+# 1. In a clean Python 3.11 environment, install runtime dependencies:
+pip install -r requirements.txt
+
+# 2. Export exact pinned runtime packages to requirements.lock:
+pip freeze > requirements.lock
+
+# 3. Install development dependencies:
+pip install -r requirements-dev.txt
+
+# 4. Export or format requirements-dev.lock:
+# requirements-dev.lock references '-r requirements.lock' and appends exact pinned dev tools:
+# (iniconfig, pluggy, pygments, pytest, ruff)
+```
+
+---
 
 ## How to Run Tests and Linting
 ```bash
@@ -60,8 +116,3 @@ pytest -v
 # Run linter
 ruff check .
 ```
-
-## Coming Soon
-### How to Run with Docker
-- Multi-container orchestration with Docker Compose (`api`, `postgres:16`, `qdrant`).
-- Automated container health checks and persistent storage volumes.
