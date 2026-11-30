@@ -1,0 +1,40 @@
+{
+  "document_type": "clinical_guideline",
+  "filename": "guideline_lipid_management_targets.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "< 100",
+      "test_name": "Optimal Standard LDL-C Target",
+      "unit": "mg/dL",
+      "value": "100"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "< 70",
+      "test_name": "High Risk Secondary Prevention LDL-C Target",
+      "unit": "mg/dL",
+      "value": "70"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "< 150",
+      "test_name": "Normal Fasting Triglycerides",
+      "unit": "mg/dL",
+      "value": "150"
+    }
+  ],
+  "page_count": 1,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Dyslipidemia Management Targets",
+        "CPG-LIP-002",
+        "LDL Cholesterol",
+        "SYNTHETIC - NOT FOR CLINICAL USE"
+      ],
+      "page_number": 1
+    }
+  ]
+}

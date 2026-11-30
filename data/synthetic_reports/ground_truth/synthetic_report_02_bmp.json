@@ -1,0 +1,76 @@
+{
+  "document_type": "lab_report",
+  "filename": "synthetic_report_02_bmp.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "136 - 145",
+      "test_name": "Sodium",
+      "unit": "mmol/L",
+      "value": "140"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "3.5 - 5.1",
+      "test_name": "Potassium",
+      "unit": "mmol/L",
+      "value": "4.2"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "98 - 107",
+      "test_name": "Chloride",
+      "unit": "mmol/L",
+      "value": "102"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "22 - 29",
+      "test_name": "Carbon Dioxide (Bicarbonate)",
+      "unit": "mmol/L",
+      "value": "25"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "7 - 20",
+      "test_name": "Blood Urea Nitrogen (BUN)",
+      "unit": "mg/dL",
+      "value": "15"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "0.70 - 1.30",
+      "test_name": "Creatinine",
+      "unit": "mg/dL",
+      "value": "0.95"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "70 - 99",
+      "test_name": "Glucose",
+      "unit": "mg/dL",
+      "value": "92"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "8.6 - 10.2",
+      "test_name": "Calcium",
+      "unit": "mg/dL",
+      "value": "9.4"
+    }
+  ],
+  "page_count": 1,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Test Patient 002",
+        "SYN-0002",
+        "SYNTHETIC REPORT",
+        "Sodium",
+        "Calcium"
+      ],
+      "page_number": 1
+    }
+  ]
+}

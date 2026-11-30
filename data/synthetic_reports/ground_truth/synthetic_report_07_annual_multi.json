@@ -1,0 +1,140 @@
+{
+  "document_type": "lab_report",
+  "filename": "synthetic_report_07_annual_multi.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "4.5 - 11.0",
+      "test_name": "White Blood Cell Count (WBC)",
+      "unit": "10*3/uL",
+      "value": "6.8"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "4.30 - 5.90",
+      "test_name": "Red Blood Cell Count (RBC)",
+      "unit": "10*6/uL",
+      "value": "4.75"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "13.5 - 17.5",
+      "test_name": "Hemoglobin",
+      "unit": "g/dL",
+      "value": "14.2"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "41.0 - 53.0",
+      "test_name": "Hematocrit",
+      "unit": "%",
+      "value": "42.1"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "80.0 - 100.0",
+      "test_name": "Mean Corpuscular Volume (MCV)",
+      "unit": "fL",
+      "value": "88.6"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "27.0 - 33.0",
+      "test_name": "Mean Corpuscular Hemoglobin (MCH)",
+      "unit": "pg",
+      "value": "29.9"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "150 - 450",
+      "test_name": "Platelet Count",
+      "unit": "10*3/uL",
+      "value": "245"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "1.8 - 7.7",
+      "test_name": "Neutrophils Absolute",
+      "unit": "10*3/uL",
+      "value": "4.1"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "136 - 145",
+      "test_name": "Sodium",
+      "unit": "mmol/L",
+      "value": "140"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "3.5 - 5.1",
+      "test_name": "Potassium",
+      "unit": "mmol/L",
+      "value": "4.2"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "98 - 107",
+      "test_name": "Chloride",
+      "unit": "mmol/L",
+      "value": "102"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "22 - 29",
+      "test_name": "Carbon Dioxide (Bicarbonate)",
+      "unit": "mmol/L",
+      "value": "25"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "7 - 20",
+      "test_name": "Blood Urea Nitrogen (BUN)",
+      "unit": "mg/dL",
+      "value": "15"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "0.70 - 1.30",
+      "test_name": "Creatinine",
+      "unit": "mg/dL",
+      "value": "0.95"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "70 - 99",
+      "test_name": "Glucose",
+      "unit": "mg/dL",
+      "value": "92"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "8.6 - 10.2",
+      "test_name": "Calcium",
+      "unit": "mg/dL",
+      "value": "9.4"
+    }
+  ],
+  "page_count": 2,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Test Patient 007",
+        "SYN-0007",
+        "Hematology Assessment",
+        "White Blood Cell Count (WBC)"
+      ],
+      "page_number": 1
+    },
+    {
+      "expected_phrases": [
+        "Test Patient 007",
+        "SYN-0007",
+        "Metabolic Chemistry Assessment",
+        "Sodium"
+      ],
+      "page_number": 2
+    }
+  ]
+}

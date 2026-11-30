@@ -1,0 +1,212 @@
+{
+  "document_type": "lab_report",
+  "filename": "synthetic_report_10_inpatient_summary.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "4.5 - 11.0",
+      "test_name": "White Blood Cell Count (WBC)",
+      "unit": "10*3/uL",
+      "value": "6.8"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "4.30 - 5.90",
+      "test_name": "Red Blood Cell Count (RBC)",
+      "unit": "10*6/uL",
+      "value": "4.75"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "13.5 - 17.5",
+      "test_name": "Hemoglobin",
+      "unit": "g/dL",
+      "value": "14.2"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "41.0 - 53.0",
+      "test_name": "Hematocrit",
+      "unit": "%",
+      "value": "42.1"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "80.0 - 100.0",
+      "test_name": "Mean Corpuscular Volume (MCV)",
+      "unit": "fL",
+      "value": "88.6"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "27.0 - 33.0",
+      "test_name": "Mean Corpuscular Hemoglobin (MCH)",
+      "unit": "pg",
+      "value": "29.9"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "150 - 450",
+      "test_name": "Platelet Count",
+      "unit": "10*3/uL",
+      "value": "245"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "1.8 - 7.7",
+      "test_name": "Neutrophils Absolute",
+      "unit": "10*3/uL",
+      "value": "4.1"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "136 - 145",
+      "test_name": "Sodium",
+      "unit": "mmol/L",
+      "value": "140"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "3.5 - 5.1",
+      "test_name": "Potassium",
+      "unit": "mmol/L",
+      "value": "4.2"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "98 - 107",
+      "test_name": "Chloride",
+      "unit": "mmol/L",
+      "value": "102"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "22 - 29",
+      "test_name": "Carbon Dioxide (Bicarbonate)",
+      "unit": "mmol/L",
+      "value": "25"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "7 - 20",
+      "test_name": "Blood Urea Nitrogen (BUN)",
+      "unit": "mg/dL",
+      "value": "15"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "0.70 - 1.30",
+      "test_name": "Creatinine",
+      "unit": "mg/dL",
+      "value": "0.95"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "70 - 99",
+      "test_name": "Glucose",
+      "unit": "mg/dL",
+      "value": "92"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "8.6 - 10.2",
+      "test_name": "Calcium",
+      "unit": "mg/dL",
+      "value": "9.4"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "< 200",
+      "test_name": "Total Cholesterol",
+      "unit": "mg/dL",
+      "value": "185"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "< 150",
+      "test_name": "Triglycerides",
+      "unit": "mg/dL",
+      "value": "140"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "> 40",
+      "test_name": "HDL Cholesterol",
+      "unit": "mg/dL",
+      "value": "52"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "< 100",
+      "test_name": "LDL Cholesterol (Calculated)",
+      "unit": "mg/dL",
+      "value": "105"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "< 130",
+      "test_name": "Non-HDL Cholesterol",
+      "unit": "mg/dL",
+      "value": "133"
+    },
+    {
+      "page_number": 3,
+      "reference_range": "11.0 - 13.5",
+      "test_name": "Prothrombin Time (PT)",
+      "unit": "sec",
+      "value": "12.2"
+    },
+    {
+      "page_number": 3,
+      "reference_range": "0.8 - 1.2",
+      "test_name": "INR",
+      "unit": "ratio",
+      "value": "1.05"
+    },
+    {
+      "page_number": 3,
+      "reference_range": "25.0 - 35.0",
+      "test_name": "Partial Thromboplastin Time (aPTT)",
+      "unit": "sec",
+      "value": "31.4"
+    },
+    {
+      "page_number": 3,
+      "reference_range": "200 - 400",
+      "test_name": "Fibrinogen",
+      "unit": "mg/dL",
+      "value": "285"
+    }
+  ],
+  "page_count": 3,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Test Patient 010",
+        "SYN-0010",
+        "Complete Blood Count",
+        "White Blood Cell Count (WBC)"
+      ],
+      "page_number": 1
+    },
+    {
+      "expected_phrases": [
+        "Test Patient 010",
+        "SYN-0010",
+        "Basic Metabolic Panel",
+        "Lipid Fractions"
+      ],
+      "page_number": 2
+    },
+    {
+      "expected_phrases": [
+        "Test Patient 010",
+        "SYN-0010",
+        "Coagulation Profile",
+        "Discharge Laboratory Attestation"
+      ],
+      "page_number": 3
+    }
+  ]
+}

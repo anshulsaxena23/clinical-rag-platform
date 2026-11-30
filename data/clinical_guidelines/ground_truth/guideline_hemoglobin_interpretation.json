@@ -1,0 +1,41 @@
+{
+  "document_type": "clinical_guideline",
+  "filename": "guideline_hemoglobin_interpretation.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "13.5 - 17.5",
+      "test_name": "Adult Male Hemoglobin Lower Bound",
+      "unit": "g/dL",
+      "value": "13.5"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "12.0 - 15.5",
+      "test_name": "Adult Female Hemoglobin Lower Bound",
+      "unit": "g/dL",
+      "value": "12.0"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "< 8.0",
+      "test_name": "Severe Anemia Upper Threshold",
+      "unit": "g/dL",
+      "value": "8.0"
+    }
+  ],
+  "page_count": 1,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Adult Hemoglobin Evaluation",
+        "CPG-HEM-001",
+        "Severe Anemia",
+        "13.5 - 17.5",
+        "SYNTHETIC - NOT FOR CLINICAL USE"
+      ],
+      "page_number": 1
+    }
+  ]
+}

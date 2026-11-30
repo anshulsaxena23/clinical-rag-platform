@@ -101,9 +101,36 @@ pip freeze > requirements.lock
 # 3. Install development dependencies:
 pip install -r requirements-dev.txt
 
-# 4. Export or format requirements-dev.lock:
-# requirements-dev.lock references '-r requirements.lock' and appends exact pinned dev tools:
-# (iniconfig, pluggy, pygments, pytest, ruff)
+# 4. Generate requirements-dev.lock (referencing requirements.lock and freezing dev-only packages):
+echo "# Exact development and test dependencies locked for Python 3.11" > requirements-dev.lock
+echo "-r requirements.lock" >> requirements-dev.lock
+python -c '
+with open("requirements.lock") as f:
+    prod = {line.split("==")[0].lower() for line in f if "==" in line}
+import subprocess
+out = subprocess.check_output(["pip", "freeze"]).decode().strip().split("\n")
+dev = [l for l in out if l.split("==")[0].lower() not in prod]
+print("\n".join(sorted(dev)))
+' >> requirements-dev.lock
+```
+
+---
+
+## Synthetic Evaluation Dataset
+
+This repository includes a deterministic, fully synthetic evaluation dataset to benchmark document parsing, table extraction, and evidence retrieval:
+- **Synthetic Lab Reports (`data/synthetic_reports/`):** 12 PDF reports comprising 10 standard clinical panels (CBC, BMP, Lipid, CMP, Renal, Hepatic, multi-panel encounters, longitudinal follow-ups, and inpatient summaries) and 2 edge cases (a table split across page boundaries, and a rasterized scanned document with zero text layer).
+- **Clinical Practice Guidelines (`data/clinical_guidelines/`):** 3 original generic guidelines covering adult hemoglobin thresholds, lipid targets, and electrolyte/renal homeostasis.
+- **Ground-Truth JSON (`ground_truth/`):** Each document has a matching schema-validated JSON file detailing page counts, text layer flags, expected page phrases, and exact test result rows (with page numbers).
+- **Clinical Safety Disclaimer:** All patient identities (e.g. `Test Patient 001`), identifiers (`SYN-0001`), and medical values are synthetic test fixtures and are **NOT FOR CLINICAL USE**.
+
+### How to Generate and Verify Synthetic Data
+```bash
+# Generate all 15 synthetic PDFs and 15 ground-truth JSON definitions:
+python scripts/generate_synthetic_data.py
+
+# Sanity-check dataset structure, page counts, text layers, and split tables:
+python scripts/verify_synthetic_data.py
 ```
 
 ---

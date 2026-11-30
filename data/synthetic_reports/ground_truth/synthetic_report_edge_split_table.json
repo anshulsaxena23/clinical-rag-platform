@@ -1,0 +1,196 @@
+{
+  "document_type": "lab_report",
+  "filename": "synthetic_report_edge_split_table.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "275 - 295",
+      "test_name": "Serum Osmolality",
+      "unit": "mOsm/kg",
+      "value": "292"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "8 - 16",
+      "test_name": "Anion Gap",
+      "unit": "mmol/L",
+      "value": "11"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "6.0 - 8.3",
+      "test_name": "Total Protein",
+      "unit": "g/dL",
+      "value": "7.0"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "3.5 - 5.0",
+      "test_name": "Albumin",
+      "unit": "g/dL",
+      "value": "4.2"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "2.0 - 3.5",
+      "test_name": "Globulin (Calculated)",
+      "unit": "g/dL",
+      "value": "2.8"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "1.1 - 2.5",
+      "test_name": "A/G Ratio",
+      "unit": "ratio",
+      "value": "1.5"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "0.2 - 1.2",
+      "test_name": "Total Bilirubin",
+      "unit": "mg/dL",
+      "value": "0.7"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "0.0 - 0.3",
+      "test_name": "Direct Bilirubin",
+      "unit": "mg/dL",
+      "value": "0.2"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "0.2 - 0.8",
+      "test_name": "Indirect Bilirubin",
+      "unit": "mg/dL",
+      "value": "0.5"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "44 - 147",
+      "test_name": "Alkaline Phosphatase",
+      "unit": "U/L",
+      "value": "74"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "9 - 48",
+      "test_name": "Gamma-Glutamyl Transferase (GGT)",
+      "unit": "U/L",
+      "value": "28"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "140 - 280",
+      "test_name": "Lactate Dehydrogenase (LDH)",
+      "unit": "U/L",
+      "value": "165"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "30 - 200",
+      "test_name": "Creatine Kinase (Total)",
+      "unit": "U/L",
+      "value": "95"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "3.5 - 7.2",
+      "test_name": "Uric Acid",
+      "unit": "mg/dL",
+      "value": "5.4"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "1.7 - 2.2",
+      "test_name": "Magnesium",
+      "unit": "mg/dL",
+      "value": "2.1"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "2.5 - 4.5",
+      "test_name": "Phosphorus",
+      "unit": "mg/dL",
+      "value": "3.6"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "60 - 170",
+      "test_name": "Iron (Total)",
+      "unit": "ug/dL",
+      "value": "88"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "240 - 450",
+      "test_name": "Total Iron Binding Capacity (TIBC)",
+      "unit": "ug/dL",
+      "value": "310"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "20.0 - 50.0",
+      "test_name": "Transferrin Saturation",
+      "unit": "%",
+      "value": "28.4"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "30 - 400",
+      "test_name": "Ferritin",
+      "unit": "ng/mL",
+      "value": "145"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "0.45 - 4.50",
+      "test_name": "Thyroid Stimulating Hormone (TSH)",
+      "unit": "uIU/mL",
+      "value": "2.15"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "0.82 - 1.77",
+      "test_name": "Free Thyroxine (Free T4)",
+      "unit": "ng/dL",
+      "value": "1.22"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "71 - 180",
+      "test_name": "Total Triiodothyronine (T3)",
+      "unit": "ng/dL",
+      "value": "118"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "< 1.0",
+      "test_name": "High Sensitivity CRP",
+      "unit": "mg/L",
+      "value": "0.8"
+    }
+  ],
+  "page_count": 2,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Test Patient 011",
+        "SYN-0011",
+        "Serum Osmolality",
+        "Anion Gap",
+        "Total Protein",
+        "Albumin"
+      ],
+      "page_number": 1
+    },
+    {
+      "expected_phrases": [
+        "Total Triiodothyronine (T3)",
+        "High Sensitivity CRP"
+      ],
+      "page_number": 2
+    }
+  ]
+}

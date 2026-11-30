@@ -1,0 +1,55 @@
+{
+  "document_type": "lab_report",
+  "filename": "synthetic_report_03_lipid.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "< 200",
+      "test_name": "Total Cholesterol",
+      "unit": "mg/dL",
+      "value": "185"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "< 150",
+      "test_name": "Triglycerides",
+      "unit": "mg/dL",
+      "value": "140"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "> 40",
+      "test_name": "HDL Cholesterol",
+      "unit": "mg/dL",
+      "value": "52"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "< 100",
+      "test_name": "LDL Cholesterol (Calculated)",
+      "unit": "mg/dL",
+      "value": "105"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "< 130",
+      "test_name": "Non-HDL Cholesterol",
+      "unit": "mg/dL",
+      "value": "133"
+    }
+  ],
+  "page_count": 1,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Test Patient 003",
+        "SYN-0003",
+        "SYNTHETIC REPORT",
+        "Total Cholesterol",
+        "Non-HDL Cholesterol"
+      ],
+      "page_number": 1
+    }
+  ]
+}

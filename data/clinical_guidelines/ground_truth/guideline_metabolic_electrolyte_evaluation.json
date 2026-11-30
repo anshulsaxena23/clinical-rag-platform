@@ -1,0 +1,55 @@
+{
+  "document_type": "clinical_guideline",
+  "filename": "guideline_metabolic_electrolyte_evaluation.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "136 - 145",
+      "test_name": "Serum Sodium Lower Normal Bound",
+      "unit": "mmol/L",
+      "value": "136"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "> 6.2",
+      "test_name": "Serum Potassium Critical High Limit",
+      "unit": "mmol/L",
+      "value": "6.2"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "70 - 99",
+      "test_name": "Normal Fasting Glucose Upper Bound",
+      "unit": "mg/dL",
+      "value": "99"
+    },
+    {
+      "page_number": 2,
+      "reference_range": ">= 126",
+      "test_name": "Provisional Diabetes Fasting Glucose Threshold",
+      "unit": "mg/dL",
+      "value": "126"
+    }
+  ],
+  "page_count": 2,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Serum Electrolyte Parameters",
+        "CPG-MET-003",
+        "Serum Sodium (Na)",
+        "SYNTHETIC - NOT FOR CLINICAL USE"
+      ],
+      "page_number": 1
+    },
+    {
+      "expected_phrases": [
+        "Renal Biomarkers & Fasting Glucose",
+        "Blood Urea Nitrogen",
+        "Fasting Plasma Glucose"
+      ],
+      "page_number": 2
+    }
+  ]
+}

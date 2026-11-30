@@ -1,0 +1,84 @@
+{
+  "document_type": "lab_report",
+  "filename": "synthetic_report_09_longitudinal.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "13.5 - 17.5",
+      "test_name": "Hemoglobin (Baseline)",
+      "unit": "g/dL",
+      "value": "11.2"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "41.0 - 53.0",
+      "test_name": "Hematocrit (Baseline)",
+      "unit": "%",
+      "value": "34.5"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "80.0 - 100.0",
+      "test_name": "MCV (Baseline)",
+      "unit": "fL",
+      "value": "74.2"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "150 - 450",
+      "test_name": "Platelet Count (Baseline)",
+      "unit": "10*3/uL",
+      "value": "260"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "13.5 - 17.5",
+      "test_name": "Hemoglobin (Follow-Up)",
+      "unit": "g/dL",
+      "value": "13.6"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "41.0 - 53.0",
+      "test_name": "Hematocrit (Follow-Up)",
+      "unit": "%",
+      "value": "40.8"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "80.0 - 100.0",
+      "test_name": "MCV (Follow-Up)",
+      "unit": "fL",
+      "value": "82.5"
+    },
+    {
+      "page_number": 2,
+      "reference_range": "150 - 450",
+      "test_name": "Platelet Count (Follow-Up)",
+      "unit": "10*3/uL",
+      "value": "252"
+    }
+  ],
+  "page_count": 2,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Test Patient 009",
+        "SYN-0009",
+        "Baseline Complete Blood Count",
+        "11.2"
+      ],
+      "page_number": 1
+    },
+    {
+      "expected_phrases": [
+        "Test Patient 009",
+        "SYN-0009",
+        "Follow-Up Complete Blood Count",
+        "13.6"
+      ],
+      "page_number": 2
+    }
+  ]
+}

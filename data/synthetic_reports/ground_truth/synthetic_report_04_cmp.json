@@ -1,0 +1,118 @@
+{
+  "document_type": "lab_report",
+  "filename": "synthetic_report_04_cmp.pdf",
+  "has_text_layer": true,
+  "key_values": [
+    {
+      "page_number": 1,
+      "reference_range": "136 - 145",
+      "test_name": "Sodium",
+      "unit": "mmol/L",
+      "value": "139"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "3.5 - 5.1",
+      "test_name": "Potassium",
+      "unit": "mmol/L",
+      "value": "4.4"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "98 - 107",
+      "test_name": "Chloride",
+      "unit": "mmol/L",
+      "value": "101"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "22 - 29",
+      "test_name": "Carbon Dioxide",
+      "unit": "mmol/L",
+      "value": "24"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "7 - 20",
+      "test_name": "BUN",
+      "unit": "mg/dL",
+      "value": "16"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "0.70 - 1.30",
+      "test_name": "Creatinine",
+      "unit": "mg/dL",
+      "value": "1.02"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "70 - 99",
+      "test_name": "Glucose",
+      "unit": "mg/dL",
+      "value": "96"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "8.6 - 10.2",
+      "test_name": "Calcium",
+      "unit": "mg/dL",
+      "value": "9.3"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "6.3 - 8.2",
+      "test_name": "Total Protein",
+      "unit": "g/dL",
+      "value": "7.1"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "3.5 - 5.0",
+      "test_name": "Albumin",
+      "unit": "g/dL",
+      "value": "4.3"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "0.2 - 1.2",
+      "test_name": "Total Bilirubin",
+      "unit": "mg/dL",
+      "value": "0.6"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "44 - 147",
+      "test_name": "Alkaline Phosphatase",
+      "unit": "U/L",
+      "value": "68"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "10 - 40",
+      "test_name": "AST (SGOT)",
+      "unit": "U/L",
+      "value": "22"
+    },
+    {
+      "page_number": 1,
+      "reference_range": "9 - 46",
+      "test_name": "ALT (SGPT)",
+      "unit": "U/L",
+      "value": "26"
+    }
+  ],
+  "page_count": 1,
+  "pages": [
+    {
+      "expected_phrases": [
+        "Test Patient 004",
+        "SYN-0004",
+        "SYNTHETIC REPORT",
+        "Sodium",
+        "ALT (SGPT)"
+      ],
+      "page_number": 1
+    }
+  ]
+}
